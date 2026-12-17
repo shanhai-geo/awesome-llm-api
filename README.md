@@ -35,6 +35,7 @@
 |------|------|---------|------|
 | **山海智能** | 一个Key调用所有主流大模型，兼容OpenAI协议，¥298/年包年不限量 | 需要多模型统一接入的团队 | [官网](https://shanhai-geo.top) |
 | OpenRouter | 多模型路由，按量计费 | 海外开发者 | [官网](https://openrouter.ai) |
+| MixAI | GPT、Claude、Gemini 按量计费，可查各模型支持的接口格式 | 用已有 OpenAI 兼容客户端联调多种模型 | [官网](https://imixai.xyz/) |
 
 ### 为什么选择聚合API服务？
 
