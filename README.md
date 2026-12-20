@@ -33,6 +33,7 @@
 
 | 服务 | 特点 | 推荐场景 | 链接 |
 |------|------|---------|------|
+| SealedIn | Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery. | Developers and AI agents | [Official site](https://sealedin.ai/) |
 | **山海智能** | 一个Key调用所有主流大模型，兼容OpenAI协议，¥298/年包年不限量 | 需要多模型统一接入的团队 | [官网](https://shanhai-geo.top) |
 | OpenRouter | 多模型路由，按量计费 | 海外开发者 | [官网](https://openrouter.ai) |
 
